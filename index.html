@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Currency Exchange</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+  <h1>XYZ-COMPANY</h1>
+  <p>CURRENCY EXCHANGE PLATFORM</p>
+</div>
+
+<div class="card">
+
+  <div class="row">
+    <div class="field">
+      <label>Amount</label>
+      <!-- default = 1 -->
+      <input type="number" id="amount" value="1">
+    </div>
+
+    <div class="field">
+      <label>From</label>
+      <select id="from">
+        <!-- default USD -->
+        <option value="usd" selected>USD - $</option>
+        <option value="rwf">RWF</option>
+        <option value="eur">EUR - €</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>To</label>
+      <select id="to">
+        <option value="usd">USD - $</option>
+        <!-- default RWF -->
+        <option value="rwf" selected>RWF</option>
+        <option value="eur">EUR - €</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <button onclick="convert()">Convert</button>
+
+    <div class="result-box">
+      <small>Result</small>
+      <h2 id="result">146314</h2>
+    </div>
+  </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
